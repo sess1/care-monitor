@@ -1,0 +1,467 @@
+/* ========================================
+   AUTHENTICATION PAGES - Login & Register
+   ======================================== */
+
+/* ---- PAGE BACKGROUND ---- */
+.auth-page {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    position: relative;
+    overflow: hidden;
+}
+
+/* Teacher Login Background - Warm Yellow */
+.auth-page.teacher-bg {
+    background: linear-gradient(135deg, #fff8e1, #ffe69b);
+}
+
+/* Supervisor Login Background - Soft Green */
+.auth-page.supervisor-bg {
+    background: linear-gradient(135deg, #e8f5e9, #a5d6a7);
+}
+
+/* Parent Login Background - Soft Blue */
+.auth-page.parent-bg {
+    background: linear-gradient(135deg, #e3f2fd, #90caf9);
+}
+
+/* Default Login Background */
+.auth-page.default-bg {
+    background: linear-gradient(135deg, #f5f5f5, #e0e0e0);
+}
+
+/* Background decorations - soft circles */
+.auth-page::before {
+    content: '';
+    position: absolute;
+    top: -20%;
+    right: -10%;
+    width: 400px;
+    height: 400px;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.4);
+}
+
+.auth-page::after {
+    content: '';
+    position: absolute;
+    bottom: -20%;
+    left: -10%;
+    width: 350px;
+    height: 350px;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.3);
+}
+
+/* ---- AUTH CARD ---- */
+.auth-card {
+    width: 100%;
+    max-width: 460px;
+    background: #ffffff;
+    border-radius: 24px;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+    animation: fadeInUp 0.6s ease;
+    position: relative;
+    z-index: 1;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* ---- AUTH HEADER ---- */
+.auth-header {
+    padding: 35px 30px 25px;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+}
+
+/* Decorative pattern on header */
+.auth-header::after {
+    content: '✦ ✦ ✦ ✦ ✦';
+    position: absolute;
+    bottom: 5px;
+    left: 50%;
+    transform: translateX(-50%);
+    font-size: 10px;
+    letter-spacing: 8px;
+    opacity: 0.3;
+    color: inherit;
+}
+
+.auth-header .logo-icon {
+    font-size: 48px;
+    margin-bottom: 8px;
+    display: block;
+}
+
+.auth-header .logo-icon i {
+    font-size: 48px;
+}
+
+.auth-header h3 {
+    font-weight: 700;
+    font-size: 28px;
+    margin: 0;
+    letter-spacing: 1px;
+}
+
+.auth-header p {
+    margin: 5px 0 0;
+    font-size: 14px;
+    opacity: 0.85;
+    font-weight: 400;
+}
+
+/* ---- Teacher Header (Warm Yellow) ---- */
+.auth-header.teacher-header {
+    background: linear-gradient(135deg, #ffc107, #ffb300);
+    color: #3e2723;
+}
+
+.auth-header.teacher-header .logo-icon {
+    color: #3e2723;
+}
+
+/* ---- Supervisor Header (Soft Green) ---- */
+.auth-header.supervisor-header {
+    background: linear-gradient(135deg, #43a047, #2e7d32);
+    color: #ffffff;
+}
+
+/* ---- Parent Header (Warm Blue) ---- */
+.auth-header.parent-header {
+    background: linear-gradient(135deg, #1e88e5, #1565c0);
+    color: #ffffff;
+}
+
+/* ---- Default Header ---- */
+.auth-header.default-header {
+    background: linear-gradient(135deg, #ffb74d, #ffa726);
+    color: #3e2723;
+}
+
+/* ---- AUTH BODY ---- */
+.auth-body {
+    padding: 30px 30px 35px;
+    background: #ffffff;
+}
+
+/* ---- FORM FIELDS ---- */
+.auth-body .form-label {
+    font-weight: 600;
+    font-size: 13px;
+    color: #4a4a4a;
+    margin-bottom: 6px;
+}
+
+.auth-body .form-control,
+.auth-body .form-select {
+    border-radius: 12px;
+    padding: 12px 16px;
+    font-size: 14px;
+    border: 2px solid #f0f0f0;
+    transition: all 0.3s ease;
+    background: #fafafa;
+    color: #333;
+}
+
+.auth-body .form-control:focus,
+.auth-body .form-select:focus {
+    border-color: #ffb74d;
+    box-shadow: 0 0 0 4px rgba(255, 183, 77, 0.2);
+    background: #ffffff;
+}
+
+.auth-body .form-control::placeholder {
+    color: #bbb;
+}
+
+/* ---- Input with icon ---- */
+.input-group-icon {
+    position: relative;
+}
+
+.input-group-icon .form-control {
+    padding-left: 45px;
+}
+
+.input-group-icon .input-icon {
+    position: absolute;
+    left: 16px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #bbb;
+    font-size: 18px;
+    z-index: 5;
+    transition: color 0.3s ease;
+}
+
+.input-group-icon .form-control:focus + .input-icon,
+.input-group-icon .form-control:focus ~ .input-icon {
+    color: #ffb74d;
+}
+
+/* ---- AUTH BUTTON ---- */
+.auth-btn {
+    padding: 14px;
+    font-size: 16px;
+    font-weight: 700;
+    border: none;
+    border-radius: 12px;
+    transition: all 0.3s ease;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    width: 100%;
+    margin-top: 5px;
+    cursor: pointer;
+}
+
+.auth-btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.15);
+}
+
+.auth-btn:active {
+    transform: translateY(0);
+}
+
+/* ---- Teacher Button (Warm Yellow) ---- */
+.auth-btn.teacher-btn {
+    background: linear-gradient(135deg, #ffc107, #ffb300);
+    color: #3e2723;
+}
+
+.auth-btn.teacher-btn:hover {
+    box-shadow: 0 8px 30px rgba(255, 193, 7, 0.4);
+}
+
+/* ---- Supervisor Button (Soft Green) ---- */
+.auth-btn.supervisor-btn {
+    background: linear-gradient(135deg, #43a047, #2e7d32);
+    color: #ffffff;
+}
+
+.auth-btn.supervisor-btn:hover {
+    box-shadow: 0 8px 30px rgba(67, 160, 71, 0.4);
+}
+
+/* ---- Parent Button (Warm Blue) ---- */
+.auth-btn.parent-btn {
+    background: linear-gradient(135deg, #1e88e5, #1565c0);
+    color: #ffffff;
+}
+
+.auth-btn.parent-btn:hover {
+    box-shadow: 0 8px 30px rgba(30, 136, 229, 0.4);
+}
+
+/* ---- Default Button ---- */
+.auth-btn.default-btn {
+    background: linear-gradient(135deg, #ffb74d, #ffa726);
+    color: #3e2723;
+}
+
+.auth-btn.default-btn:hover {
+    box-shadow: 0 8px 30px rgba(255, 183, 77, 0.4);
+}
+
+/* ---- AUTH LINKS ---- */
+.auth-links {
+    text-align: center;
+    margin-top: 20px;
+    padding-top: 15px;
+    border-top: 1px solid #f0f0f0;
+}
+
+.auth-links a {
+    color: #0d6efd;
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+.auth-links a:hover {
+    color: #0a58ca;
+    text-decoration: underline;
+}
+
+/* ---- Teacher Theme Auth Links ---- */
+.auth-header.teacher-header ~ .auth-body .auth-links a {
+    color: #d49b00;
+}
+
+.auth-header.teacher-header ~ .auth-body .auth-links a:hover {
+    color: #b88600;
+}
+
+/* ---- Supervisor Theme Auth Links ---- */
+.auth-header.supervisor-header ~ .auth-body .auth-links a {
+    color: #1e7e34;
+}
+
+.auth-header.supervisor-header ~ .auth-body .auth-links a:hover {
+    color: #146c43;
+}
+
+/* ---- Parent Theme Auth Links ---- */
+.auth-header.parent-header ~ .auth-body .auth-links a {
+    color: #0d6efd;
+}
+
+.auth-header.parent-header ~ .auth-body .auth-links a:hover {
+    color: #0a58ca;
+}
+
+/* ---- ALERT MESSAGES ---- */
+.auth-body .alert {
+    border-radius: 12px;
+    border: none;
+    padding: 12px 16px;
+    font-size: 14px;
+}
+
+.auth-body .alert-danger {
+    background: #ffebee;
+    color: #c62828;
+}
+
+.auth-body .alert-danger ul {
+    margin: 0;
+    padding-left: 20px;
+}
+
+/* ---- READONLY FIELDS (Register) ---- */
+.readonly-field {
+    background-color: #f5f5f5 !important;
+    cursor: not-allowed;
+    opacity: 0.8;
+    color: #666;
+}
+
+/* ---- INFO TEXT ---- */
+.info-text {
+    font-size: 12px;
+    color: #999;
+    margin-top: 5px;
+}
+
+/* ---- PARENT ID BOX (Register Success) ---- */
+.parent-id-box {
+    background: linear-gradient(135deg, #e3f2fd, #bbdefb);
+    padding: 20px;
+    border-radius: 16px;
+    text-align: center;
+    margin: 15px 0;
+    border: 2px dashed #1e88e5;
+}
+
+.parent-id-box small {
+    font-size: 12px;
+    color: #555;
+    display: block;
+}
+
+.parent-id-number {
+    font-size: 32px;
+    font-weight: 700;
+    color: #1565c0;
+    letter-spacing: 3px;
+    font-family: 'Courier New', monospace;
+}
+
+/* ---- SUCCESS MODAL ---- */
+.auth-modal .modal-content {
+    border-radius: 20px;
+    border: none;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.15);
+}
+
+.auth-modal .modal-header {
+    border-bottom: none;
+    padding: 25px 30px 10px;
+    background: transparent;
+}
+
+.auth-modal .modal-header .modal-title {
+    font-weight: 700;
+    color: #43a047;
+    font-size: 20px;
+}
+
+.auth-modal .modal-body {
+    padding: 10px 30px 25px;
+    text-align: center;
+}
+
+.auth-modal .modal-footer {
+    border-top: none;
+    padding: 0 30px 25px;
+    justify-content: center;
+}
+
+/* ---- RESPONSIVE ---- */
+@media (max-width: 576px) {
+    .auth-card {
+        max-width: 100%;
+        border-radius: 20px;
+    }
+
+    .auth-header {
+        padding: 25px 20px 20px;
+    }
+
+    .auth-header h3 {
+        font-size: 24px;
+    }
+
+    .auth-header .logo-icon {
+        font-size: 40px;
+    }
+
+    .auth-header .logo-icon i {
+        font-size: 40px;
+    }
+
+    .auth-body {
+        padding: 20px 20px 25px;
+    }
+
+    .auth-body .form-control,
+    .auth-body .form-select {
+        padding: 10px 14px;
+        font-size: 13px;
+    }
+
+    .auth-btn {
+        padding: 12px;
+        font-size: 14px;
+    }
+
+    .parent-id-number {
+        font-size: 26px;
+    }
+}
+
+@media (max-width: 400px) {
+    .auth-header h3 {
+        font-size: 20px;
+    }
+
+    .auth-body {
+        padding: 15px 15px 20px;
+    }
+}

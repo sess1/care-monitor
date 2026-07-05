@@ -1,0 +1,315 @@
+/* ========================================
+   PROFILE PAGE STYLES
+   ======================================== */
+
+/* ---- PROFILE CONTAINER ---- */
+.profile-container {
+    max-width: 800px;
+    margin: 0 auto;
+    background: #ffffff;
+    border-radius: 16px;
+    box-shadow: 0 2px 20px rgba(0, 0, 0, 0.08);
+    padding: 35px 40px;
+}
+
+/* ---- PROFILE HEADER ---- */
+.profile-container .profile-header {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    margin-bottom: 30px;
+    padding-bottom: 25px;
+    border-bottom: 2px solid #f0f0f0;
+}
+
+.profile-container .profile-header .avatar-large {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 40px;
+    font-weight: 700;
+    flex-shrink: 0;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+}
+
+.profile-container .profile-header .profile-title h2 {
+    margin: 0;
+    font-weight: 700;
+    color: #1a2a3a;
+    font-size: 24px;
+}
+
+.profile-container .profile-header .profile-title p {
+    margin: 5px 0 0;
+    color: #888;
+    font-size: 14px;
+}
+
+/* ---- PROFILE FORM ---- */
+.profile-container .form-section {
+    margin-bottom: 30px;
+}
+
+.profile-container .form-section .section-title {
+    font-size: 16px;
+    font-weight: 700;
+    color: #1a2a3a;
+    margin-bottom: 20px;
+    padding-bottom: 10px;
+    border-bottom: 2px solid #f0f0f0;
+}
+
+.profile-container .form-group {
+    margin-bottom: 20px;
+}
+
+.profile-container .form-group label {
+    font-weight: 600;
+    font-size: 13px;
+    color: #555;
+    margin-bottom: 6px;
+    display: block;
+}
+
+.profile-container .form-group .form-control {
+    border-radius: 10px;
+    padding: 12px 16px;
+    font-size: 14px;
+    border: 2px solid #e8e8e8;
+    transition: all 0.3s ease;
+    background: #fafafa;
+    color: #1a2a3a;
+    width: 100%;
+}
+
+.profile-container .form-group .form-control:focus {
+    border-color: #1E88E5;
+    box-shadow: 0 0 0 4px rgba(30, 136, 229, 0.15);
+    background: #ffffff;
+}
+
+.profile-container .form-group .form-control.readonly {
+    background: #f5f5f5;
+    color: #666;
+    cursor: not-allowed;
+}
+
+.profile-container .form-group .form-text {
+    font-size: 12px;
+    color: #999;
+    margin-top: 4px;
+}
+
+/* ---- PROFILE PICTURE UPLOAD ---- */
+.profile-picture-section {
+    background: #f8f9fa;
+    border-radius: 12px;
+    padding: 25px;
+    border: 2px dashed #e0e0e0;
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.profile-picture-section .upload-icon {
+    font-size: 48px;
+    color: #bbb;
+    margin-bottom: 10px;
+}
+
+.profile-picture-section .form-control-file {
+    display: block;
+    margin: 10px auto;
+    padding: 10px;
+}
+
+.profile-picture-section .file-info {
+    font-size: 12px;
+    color: #999;
+}
+
+/* ---- SAVE BUTTON ---- */
+.btn-save {
+    border: none;
+    padding: 14px 40px;
+    border-radius: 10px;
+    font-weight: 700;
+    font-size: 16px;
+    transition: all 0.3s ease;
+    width: 100%;
+    cursor: pointer;
+}
+
+.btn-save:hover {
+    transform: translateY(-2px);
+}
+
+/* ---- CHANGE PASSWORD SECTION ---- */
+.password-section {
+    margin-top: 30px;
+    padding-top: 25px;
+    border-top: 2px solid #f0f0f0;
+}
+
+.password-section .section-title {
+    font-size: 16px;
+    font-weight: 700;
+    color: #1a2a3a;
+    margin-bottom: 20px;
+    padding-bottom: 10px;
+    border-bottom: 2px solid #f0f0f0;
+}
+
+.btn-password {
+    background: #f0f0f0;
+    border: none;
+    padding: 14px 40px;
+    border-radius: 10px;
+    color: #1a2a3a;
+    font-weight: 700;
+    font-size: 16px;
+    transition: all 0.3s ease;
+    width: 100%;
+    cursor: pointer;
+}
+
+.btn-password:hover {
+    background: #e0e0e0;
+}
+
+/* ---- BACK LINK ---- */
+.back-link {
+    display: inline-block;
+    margin-top: 15px;
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+.back-link:hover {
+    text-decoration: underline;
+}
+
+/* ========================================
+   THEME COLORS
+   ======================================== */
+
+/* ---- TEACHER THEME (Yellow) ---- */
+body.teacher-theme .profile-container {
+    border-top: 5px solid #ffc107;
+}
+body.teacher-theme .profile-container .profile-header .avatar-large {
+    background: linear-gradient(135deg, #ffc107, #f5a623);
+    color: #1a2a3a;
+}
+body.teacher-theme .btn-save {
+    background: linear-gradient(135deg, #ffc107, #f5a623);
+    color: #1a2a3a;
+}
+body.teacher-theme .btn-save:hover {
+    box-shadow: 0 8px 30px rgba(255, 193, 7, 0.4);
+}
+body.teacher-theme .form-control:focus {
+    border-color: #ffc107;
+    box-shadow: 0 0 0 4px rgba(255, 193, 7, 0.2);
+}
+body.teacher-theme .back-link {
+    color: #d49b00;
+}
+body.teacher-theme .back-link:hover {
+    color: #b88600;
+}
+
+/* ---- SUPERVISOR THEME (Green) ---- */
+body.supervisor-theme .profile-container {
+    border-top: 5px solid #28a745;
+}
+body.supervisor-theme .profile-container .profile-header .avatar-large {
+    background: linear-gradient(135deg, #28a745, #1e7e34);
+    color: #ffffff;
+}
+body.supervisor-theme .btn-save {
+    background: linear-gradient(135deg, #28a745, #1e7e34);
+    color: #ffffff;
+}
+body.supervisor-theme .btn-save:hover {
+    box-shadow: 0 8px 30px rgba(40, 167, 69, 0.4);
+}
+body.supervisor-theme .form-control:focus {
+    border-color: #28a745;
+    box-shadow: 0 0 0 4px rgba(40, 167, 69, 0.2);
+}
+body.supervisor-theme .back-link {
+    color: #1e7e34;
+}
+body.supervisor-theme .back-link:hover {
+    color: #146c43;
+}
+
+/* ---- PARENT THEME (Blue) ---- */
+body.parent-theme .profile-container {
+    border-top: 5px solid #0d6efd;
+}
+body.parent-theme .profile-container .profile-header .avatar-large {
+    background: linear-gradient(135deg, #0d6efd, #0a58ca);
+    color: #ffffff;
+}
+body.parent-theme .btn-save {
+    background: linear-gradient(135deg, #0d6efd, #0a58ca);
+    color: #ffffff;
+}
+body.parent-theme .btn-save:hover {
+    box-shadow: 0 8px 30px rgba(13, 110, 253, 0.4);
+}
+body.parent-theme .form-control:focus {
+    border-color: #0d6efd;
+    box-shadow: 0 0 0 4px rgba(13, 110, 253, 0.2);
+}
+body.parent-theme .back-link {
+    color: #0a58ca;
+}
+body.parent-theme .back-link:hover {
+    color: #084298;
+}
+
+/* ---- RESPONSIVE ---- */
+@media (max-width: 768px) {
+    .profile-container {
+        padding: 20px;
+    }
+    .profile-container .profile-header {
+        flex-direction: column;
+        text-align: center;
+        gap: 15px;
+    }
+    .profile-container .profile-header .avatar-large {
+        width: 80px;
+        height: 80px;
+        font-size: 32px;
+    }
+    .profile-container .profile-header .profile-title h2 {
+        font-size: 20px;
+    }
+    .btn-save,
+    .btn-password {
+        padding: 12px 20px;
+        font-size: 14px;
+    }
+}
+
+@media (max-width: 480px) {
+    .profile-container {
+        padding: 15px;
+        border-radius: 12px;
+    }
+    .profile-container .profile-header .avatar-large {
+        width: 60px;
+        height: 60px;
+        font-size: 24px;
+    }
+    .profile-container .profile-header .profile-title h2 {
+        font-size: 18px;
+    }
+}

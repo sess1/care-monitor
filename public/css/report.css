@@ -1,0 +1,214 @@
+/* ========================================
+   PROFESSIONAL REPORT STYLES
+   ======================================== */
+
+body {
+    font-family: 'Times New Roman', Times, serif;
+    margin: 40px 50px;
+    background: #ffffff;
+    color: #1a2a3a;
+    font-size: 12px;
+    line-height: 1.5;
+}
+
+/* ===== HEADER ===== */
+.report-header {
+    text-align: center;
+    border-bottom: 2px solid #1a2a3a;
+    padding-bottom: 15px;
+    margin-bottom: 25px;
+}
+
+.report-header h1 {
+    font-size: 28px;
+    font-weight: 700;
+    margin: 0;
+    letter-spacing: 2px;
+}
+
+.report-header h2 {
+    font-size: 20px;
+    font-weight: 600;
+    margin: 5px 0;
+    color: #1a2a3a;
+}
+
+.report-header p {
+    margin: 2px 0;
+    color: #555;
+    font-size: 13px;
+}
+
+/* ===== STUDENT INFO ===== */
+.student-info table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 25px;
+}
+
+.student-info td {
+    padding: 6px 12px;
+    border: 1px solid #ccc;
+    font-size: 13px;
+}
+
+.student-info td strong {
+    display: inline-block;
+    width: 120px;
+}
+
+/* ===== SUMMARY SECTION ===== */
+.summary-section {
+    margin-bottom: 25px;
+}
+
+.summary-section h3 {
+    font-size: 16px;
+    font-weight: 700;
+    border-bottom: 1px solid #ccc;
+    padding-bottom: 5px;
+    margin-bottom: 12px;
+}
+
+.summary-section table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.summary-section th {
+    background: #f0f0f0;
+    padding: 8px 12px;
+    border: 1px solid #ccc;
+    font-weight: 700;
+    text-align: center;
+    font-size: 11px;
+    text-transform: uppercase;
+}
+
+.summary-section td {
+    padding: 10px 12px;
+    border: 1px solid #ccc;
+    text-align: center;
+    font-size: 16px;
+}
+
+/* ===== RECORDS SECTION ===== */
+.records-section {
+    margin-bottom: 25px;
+}
+
+.records-section h3 {
+    font-size: 16px;
+    font-weight: 700;
+    border-bottom: 1px solid #ccc;
+    padding-bottom: 5px;
+    margin-bottom: 12px;
+}
+
+.records-section table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.records-section thead th {
+    background: #f0f0f0;
+    padding: 8px 12px;
+    border: 1px solid #ccc;
+    font-weight: 700;
+    text-align: left;
+    font-size: 11px;
+    text-transform: uppercase;
+}
+
+.records-section tbody td {
+    padding: 8px 12px;
+    border: 1px solid #ccc;
+}
+
+.records-section tbody tr:nth-child(even) {
+    background: #f9f9f9;
+}
+
+/* ===== SCALE SECTION ===== */
+.scale-section {
+    margin-bottom: 25px;
+}
+
+.scale-section h3 {
+    font-size: 16px;
+    font-weight: 700;
+    border-bottom: 1px solid #ccc;
+    padding-bottom: 5px;
+    margin-bottom: 10px;
+}
+
+.scale-section ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.scale-section ul li {
+    padding: 4px 0;
+    font-size: 12px;
+}
+
+/* ===== NOTES SECTION ===== */
+.notes-section {
+    margin-bottom: 25px;
+}
+
+.notes-section h3 {
+    font-size: 16px;
+    font-weight: 700;
+    border-bottom: 1px solid #ccc;
+    padding-bottom: 5px;
+    margin-bottom: 10px;
+}
+
+.notes-section p {
+    font-size: 13px;
+    line-height: 1.8;
+    margin: 5px 0;
+}
+
+/* ===== SIGNATURES ===== */
+.signatures-section {
+    margin-top: 30px;
+    margin-bottom: 30px;
+}
+
+.signatures-section table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.signatures-section td {
+    text-align: center;
+    padding: 10px 20px;
+}
+
+.signature-line {
+    width: 180px;
+    border-bottom: 1px solid #1a2a3a;
+    margin: 0 auto 5px;
+}
+
+.signatures-section p {
+    margin: 3px 0;
+    font-size: 12px;
+}
+
+/* ===== FOOTER ===== */
+.report-footer {
+    text-align: center;
+    border-top: 1px solid #ccc;
+    padding-top: 15px;
+    margin-top: 20px;
+    font-size: 11px;
+    color: #666;
+}
+
+.report-footer p {
+    margin: 3px 0;
+}

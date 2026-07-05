@@ -1,0 +1,253 @@
+/* ========================================
+   TEACHER THEME - Yellow (#ffc107)
+   ======================================== */
+
+/* ---- SIDEBAR THEME ---- */
+.sidebar-brand h3 {
+    color: #ffc107;
+}
+
+.sidebar-menu .nav-link.active {
+    background: #ffc107;
+    color: #1a2a3a;
+    box-shadow: 0 4px 10px rgba(255, 193, 7, 0.3);
+}
+
+.sidebar-footer .nav-link.active {
+    color: #ffc107;
+}
+
+/* ---- TOP BAR THEME ---- */
+.top-bar .user-actions .notification-btn:hover {
+    border-color: #ffc107;
+}
+
+.top-bar .user-actions .user-info .avatar {
+    background: #ffc107;
+    color: #1a2a3a;
+}
+
+/* ---- STAT CARDS THEME ---- */
+.stat-card {
+    border-left: 4px solid #ffc107;
+}
+
+/* ---- PAGE BACKGROUND ---- */
+body {
+    background: #fef9e7;
+}
+
+/* ---- CARD HEADERS ---- */
+.card-header {
+    background: linear-gradient(135deg, #ffc107, #f5a623);
+    color: #1a2a3a;
+    border-bottom: none;
+    font-weight: 600;
+}
+
+.card-header h3,
+.card-header h4,
+.card-header h5 {
+    color: #1a2a3a;
+}
+
+/* ---- PRIMARY BUTTONS ---- */
+.btn-primary {
+    background: linear-gradient(135deg, #ffc107, #f5a623);
+    border-color: #ffc107;
+    color: #1a2a3a;
+    font-weight: 600;
+    padding: 8px 20px;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+}
+
+.btn-primary:hover {
+    background: linear-gradient(135deg, #f5a623, #e09500);
+    border-color: #e09500;
+    color: #1a2a3a;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 15px rgba(255, 193, 7, 0.4);
+}
+
+.btn-primary:focus {
+    box-shadow: 0 0 0 0.25rem rgba(255, 193, 7, 0.5);
+}
+
+.btn-primary:active {
+    background: linear-gradient(135deg, #e09500, #c48700);
+    border-color: #c48700;
+    color: #1a2a3a;
+}
+
+/* ---- SECONDARY BUTTONS (Outlined) ---- */
+.btn-outline-primary {
+    color: #ffc107;
+    border-color: #ffc107;
+}
+
+.btn-outline-primary:hover {
+    background-color: #ffc107;
+    color: #1a2a3a;
+}
+
+/* ---- TABLE HEADERS ---- */
+.table thead th {
+    background: linear-gradient(135deg, #ffc107, #f5a623);
+    color: #1a2a3a;
+    font-weight: 600;
+    border-bottom: 2px solid #e09500;
+    padding: 12px 15px;
+}
+
+.table tbody tr:hover {
+    background-color: #fff8e1;
+}
+
+/* ---- MODAL HEADERS ---- */
+.modal-header {
+    background: linear-gradient(135deg, #ffc107, #f5a623);
+    color: #1a2a3a;
+    border-bottom: none;
+    border-radius: 10px 10px 0 0;
+}
+
+.modal-header .modal-title {
+    color: #1a2a3a;
+    font-weight: 600;
+}
+
+.modal-header .btn-close {
+    filter: brightness(0);
+}
+
+/* ---- ALERTS / BANNERS ---- */
+.info-banner {
+    background: linear-gradient(135deg, #fff3cd, #ffe69b);
+    color: #856404;
+    border: 1px solid #ffc107;
+    border-radius: 8px;
+    padding: 12px 20px;
+}
+
+.alert-info {
+    background: linear-gradient(135deg, #fff3cd, #ffe69b);
+    border-color: #ffc107;
+    color: #856404;
+}
+
+/* ---- BADGES ---- */
+.badge-primary {
+    background: linear-gradient(135deg, #ffc107, #f5a623);
+    color: #1a2a3a;
+    padding: 5px 12px;
+    border-radius: 20px;
+}
+
+.badge-warning {
+    background: linear-gradient(135deg, #ffc107, #f5a623);
+    color: #1a2a3a;
+    padding: 5px 12px;
+    border-radius: 20px;
+}
+
+/* ---- PAGINATION ---- */
+.page-item.active .page-link {
+    background: linear-gradient(135deg, #ffc107, #f5a623);
+    border-color: #ffc107;
+    color: #1a2a3a;
+}
+
+.page-link {
+    color: #d49b00;
+}
+
+.page-link:hover {
+    color: #b88600;
+}
+
+/* ---- LINKS ---- */
+a:not(.nav-link):not(.btn):not(.dropdown-item):not(.page-link) {
+    color: #d49b00;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+a:not(.nav-link):not(.btn):not(.dropdown-item):not(.page-link):hover {
+    color: #b88600;
+    text-decoration: underline;
+}
+
+/* ---- FORM FOCUS ---- */
+.form-control:focus,
+.form-select:focus {
+    border-color: #ffc107;
+    box-shadow: 0 0 0 0.25rem rgba(255, 193, 7, 0.25);
+}
+
+/* ---- PROGRESS BARS ---- */
+.progress-bar {
+    background: linear-gradient(90deg, #ffc107, #f5a623);
+}
+
+/* ---- TOGGLES / SWITCHES ---- */
+.form-check-input:checked {
+    background-color: #ffc107;
+    border-color: #ffc107;
+}
+
+/* ---- NAV TABS ---- */
+.nav-tabs .nav-link.active {
+    color: #1a2a3a;
+    border-color: #ffc107;
+    border-bottom-color: #fff;
+}
+
+.nav-tabs .nav-link:hover {
+    border-color: #ffc107;
+}
+
+/* ---- DROPDOWN ITEMS ---- */
+.dropdown-item:active {
+    background-color: #ffc107;
+    color: #1a2a3a;
+}
+
+.dropdown-item:hover {
+    background-color: #fff8e1;
+    color: #1a2a3a;
+}
+
+/* ---- LIST GROUP ---- */
+.list-group-item.active {
+    background: linear-gradient(135deg, #ffc107, #f5a623);
+    border-color: #ffc107;
+    color: #1a2a3a;
+}
+
+/* ---- TOOLTIP ---- */
+.tooltip-inner {
+    background-color: #ffc107;
+    color: #1a2a3a;
+}
+
+/* ---- POPOVER ---- */
+.popover-header {
+    background: linear-gradient(135deg, #ffc107, #f5a623);
+    color: #1a2a3a;
+}
+
+/* ---- DASHBOARD CARDS ---- */
+.dashboard-card {
+    border-top: 4px solid #ffc107;
+}
+
+/* ---- FORM CARDS ---- */
+.form-card {
+    border-top: 4px solid #ffc107;
+}
+
+/* ---- PREVIEW CARDS ---- */
+.preview-card {
+    border: 1px solid #ffc107;
+}
