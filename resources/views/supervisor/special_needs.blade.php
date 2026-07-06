@@ -41,8 +41,8 @@
 
     <div class="mb-3 d-flex gap-2">
         <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#addModal">+ ADD NEW SPECIAL NEED</button>
-        <button type="button" class="btn btn-warning" id="editSelectedBtn">✏️ EDIT</button>
-        <button type="button" class="btn btn-danger" id="deleteSelectedBtn">🗑️ DELETE SELECTED</button>
+        <button type="button" class="btn btn-warning" id="editSelectedBtn">EDIT</button>
+        <button type="button" class="btn btn-danger" id="deleteSelectedBtn">DELETE SELECTED</button>
     </div>
 
     <form id="specialNeedForm">

@@ -89,7 +89,7 @@
     <!-- Export Button -->
     <div class="mb-3 text-end">
         <a href="{{ route('supervisor.reports.export', request()->query()) }}" class="btn btn-success">
-            📄 EXPORT PDF
+            EXPORT PDF
         </a>
         <button onclick="window.print()" class="btn btn-secondary">🖨️ PRINT</button>
     </div>

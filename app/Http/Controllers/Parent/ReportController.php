@@ -26,7 +26,7 @@ class ReportController extends Controller
             ->orderBy('date', 'desc')
             ->get();
 
-        // ===== GET THE LATEST REPORT FOR TEACHER NOTES =====
+        // GET THE LATEST REPORT FOR TEACHER NOTES
         $latestReport = Report::where('studentID', $student->studentID)
             ->orderBy('generatedDate', 'desc')
             ->first();
@@ -46,7 +46,7 @@ class ReportController extends Controller
             ->orderBy('date', 'desc')
             ->get();
 
-        // ===== GET THE LATEST REPORT FOR TEACHER NOTES =====
+        // GET THE LATEST REPORT FOR TEACHER NOTES
         $latestReport = Report::where('studentID', $student->studentID)
             ->orderBy('generatedDate', 'desc')
             ->first();

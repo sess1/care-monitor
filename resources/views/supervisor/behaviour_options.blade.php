@@ -202,7 +202,6 @@
         </div>
     </div>
 
-    <!-- ===== SCRIPT DIRECTLY IN CONTENT (NOT IN SCRIPTS SECTION) ===== -->
     <script>
         // Select All
         document.getElementById('selectAll').addEventListener('change', function() {

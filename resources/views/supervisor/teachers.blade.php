@@ -27,9 +27,9 @@
 
     <div class="mb-3 d-flex gap-2">
         <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#addTeacherModal">+ ADD NEW TEACHER</button>
-        <button type="button" class="btn btn-warning" id="editSelectedBtn">✏️ EDIT</button>
-        <button type="button" class="btn btn-danger" id="deleteSelectedBtn">🗑️ DELETE SELECTED</button>
-        <a href="{{ route('supervisor.teachers.export') }}" class="btn btn-secondary">📄 EXPORT TEACHER LIST</a>
+        <button type="button" class="btn btn-warning" id="editSelectedBtn"> EDIT</button>
+        <button type="button" class="btn btn-danger" id="deleteSelectedBtn">DELETE SELECTED</button>
+        <a href="{{ route('supervisor.teachers.export') }}" class="btn btn-secondary">EXPORT TEACHER LIST</a>
     </div>
 
     <form id="teacherForm">

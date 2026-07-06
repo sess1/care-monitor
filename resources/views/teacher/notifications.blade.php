@@ -95,14 +95,14 @@
                 <div class="d-flex justify-content-between align-items-start">
                     <div>
                         <span class="notification-badge badge-{{ $notification->color }}">
-                            @if($notification->type == 'parent_update') 👪 Parent Update
-                            @elseif($notification->type == 'approved') ✅ Approved
-                            @elseif($notification->type == 'rejected') ❌ Rejected
-                            @else ℹ️ System
+                            @if($notification->type == 'parent_update') Parent Update
+                            @elseif($notification->type == 'approved') Approved
+                            @elseif($notification->type == 'rejected') Rejected
+                            @else System
                             @endif
                         </span>
                         <div class="notification-message mt-2">
-                            📝 {{ $notification->message }}
+                            {{ $notification->message }}
                             <br>
                             <small>Student: {{ $notification->student_name }} ({{ $notification->student_id }})</small>
                         </div>
@@ -111,13 +111,13 @@
                         @if(!$notification->is_read)
                             <form method="POST" action="{{ route('teacher.notifications.markRead', $notification->id) }}">
                                 @csrf
-                                <button type="submit" class="btn btn-sm btn-outline-secondary">✓ Mark Read</button>
+                                <button type="submit" class="btn btn-sm btn-outline-secondary"> Mark Read</button>
                             </form>
                         @endif
                         <form method="POST" action="{{ route('teacher.notifications.delete', $notification->id) }}" onsubmit="return confirm('Delete this notification?')">
                             @csrf
                             @method('DELETE')
-                            <button type="submit" class="btn btn-sm btn-outline-danger">🗑️</button>
+                            <button type="submit" class="btn btn-sm btn-outline-danger">DELETE</button>
                         </form>
                     </div>
                 </div>

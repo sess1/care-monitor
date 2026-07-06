@@ -74,15 +74,15 @@
                 <div class="d-flex justify-content-between align-items-start">
                     <div>
                         <span class="notification-badge badge-{{ $notification->color }}">
-                            @if($notification->type == 'pending_approval') ⏳ Pending Approval
-                            @elseif($notification->type == 'approved') ✅ Approved
-                            @elseif($notification->type == 'rejected') ❌ Rejected
-                            @elseif($notification->type == 'parent_update') 👪 Parent Update
-                            @else ℹ️ System
+                            @if($notification->type == 'pending_approval') Pending Approval
+                            @elseif($notification->type == 'approved') Approved
+                            @elseif($notification->type == 'rejected') Rejected
+                            @elseif($notification->type == 'parent_update') Parent Update
+                            @else System
                             @endif
                         </span>
                         <div class="notification-message mt-2">
-                            📝 {{ $notification->message }}
+                            {{ $notification->message }}
                             <br><small>Student: {{ $notification->student_name }} ({{ $notification->student_id }})</small>
                         </div>
                     </div>
@@ -90,13 +90,13 @@
                         @if(!$notification->is_read)
                             <form method="POST" action="{{ route('supervisor.notifications.markRead', $notification->id) }}">
                                 @csrf
-                                <button type="submit" class="btn btn-sm btn-outline-secondary">✓ Mark Read</button>
+                                <button type="submit" class="btn btn-sm btn-outline-secondary">Mark Read</button>
                             </form>
                         @endif
                         <form method="POST" action="{{ route('supervisor.notifications.delete', $notification->id) }}" onsubmit="return confirm('Delete this notification?')">
                             @csrf
                             @method('DELETE')
-                            <button type="submit" class="btn btn-sm btn-outline-danger">🗑️</button>
+                            <button type="submit" class="btn btn-sm btn-outline-danger">Delete</button>
                         </form>
                     </div>
                 </div>
@@ -107,7 +107,7 @@
                     </div>
                 @endif
                 <div class="notification-time">
-                    📅 {{ \Carbon\Carbon::parse($notification->created_at)->diffForHumans() }}
+                    {{ \Carbon\Carbon::parse($notification->created_at)->diffForHumans() }}
                 </div>
             </div>
         @endforeach

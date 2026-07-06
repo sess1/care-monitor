@@ -52,12 +52,12 @@
         <div class="action-buttons">
             <form method="POST" action="{{ route('parent.notifications.markAllRead') }}">
                 @csrf
-                <button type="submit" class="btn btn-secondary btn-sm">✓ Mark All as Read</button>
+                <button type="submit" class="btn btn-secondary btn-sm"> Mark All as Read</button>
             </form>
             <form method="POST" action="{{ route('parent.notifications.clearAll') }}" onsubmit="return confirm('Delete all notifications? This cannot be undone.')">
                 @csrf
                 @method('DELETE')
-                <button type="submit" class="btn btn-danger btn-sm">🗑️ Clear All</button>
+                <button type="submit" class="btn btn-danger btn-sm"> Clear All</button>
             </form>
         </div>
     </div>
@@ -74,13 +74,13 @@
                 <div class="d-flex justify-content-between align-items-start">
                     <div>
                         <span class="notification-badge badge-{{ $notification->color }}">
-                            @if($notification->type == 'report_ready') 📄 Report Ready
-                            @elseif($notification->type == 'approved') ✅ Approved
-                            @else ℹ️ System
+                            @if($notification->type == 'report_ready') Report Ready
+                            @elseif($notification->type == 'approved') Approved
+                            @else  System
                             @endif
                         </span>
                         <div class="notification-message mt-2">
-                            📝 {{ $notification->message }}
+                            {{ $notification->message }}
                             <br><small>Child: {{ $notification->student_name }} ({{ $notification->student_id }})</small>
                         </div>
                     </div>
@@ -88,13 +88,13 @@
                         @if(!$notification->is_read)
                             <form method="POST" action="{{ route('parent.notifications.markRead', $notification->id) }}">
                                 @csrf
-                                <button type="submit" class="btn btn-sm btn-outline-secondary">✓ Mark Read</button>
+                                <button type="submit" class="btn btn-sm btn-outline-secondary">Mark Read</button>
                             </form>
                         @endif
                         <form method="POST" action="{{ route('parent.notifications.delete', $notification->id) }}" onsubmit="return confirm('Delete this notification?')">
                             @csrf
                             @method('DELETE')
-                            <button type="submit" class="btn btn-sm btn-outline-danger">🗑️</button>
+                            <button type="submit" class="btn btn-sm btn-outline-danger">Delete</button>
                         </form>
                     </div>
                 </div>
@@ -105,7 +105,7 @@
                     </div>
                 @endif
                 <div class="notification-time">
-                    📅 {{ \Carbon\Carbon::parse($notification->created_at)->diffForHumans() }}
+                    {{ \Carbon\Carbon::parse($notification->created_at)->diffForHumans() }}
                 </div>
             </div>
         @endforeach

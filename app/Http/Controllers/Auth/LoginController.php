@@ -35,7 +35,7 @@ class LoginController extends Controller
         } elseif ($request->role === 'parent') {
             $user = Parents::where('parentID', $request->id)->first();
             
-            // ===== FIXED: Check if student exists using parentID =====
+            // Check if student exists using parentID 
             if ($user) {
                 // Check if any student has this parentID
                 $child = Student::where('parentID', $request->id)->first();

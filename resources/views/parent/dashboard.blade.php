@@ -190,7 +190,7 @@
             const approved = {{ $approvedCount ?? 0 }};
             const rejected = {{ $rejectedCount ?? 0 }};
 
-            // ---- LINE CHART ----
+            // LINE CHART
             const ctx1 = document.getElementById('trendChart').getContext('2d');
             new Chart(ctx1, {
                 type: 'line',
@@ -227,7 +227,7 @@
                 }
             });
 
-            // ---- DOUGHNUT CHART ----
+            // DOUGHNUT CHART
             const ctx2 = document.getElementById('statusChart').getContext('2d');
             new Chart(ctx2, {
                 type: 'doughnut',

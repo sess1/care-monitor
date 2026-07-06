@@ -14,7 +14,7 @@ class DashboardController extends Controller
     {
         $parentID = Session::get('user_id');
         
-        // ===== FIXED: Get child using parentID =====
+        // Get child using parentID 
         $student = Student::where('parentID', $parentID)->first();
         $studentID = $student->studentID ?? null;
         
