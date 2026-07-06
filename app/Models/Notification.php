@@ -22,7 +22,7 @@ class Notification extends Model
 
     protected $table = 'notifications';
     public $timestamps = false;
-    
+
     protected $fillable = [
         'teacher_id',
         'student_id',
@@ -34,8 +34,23 @@ class Notification extends Model
         'is_read',
         'created_at',
     ];
-    
+
     protected $casts = [
         'is_read' => 'boolean',
+        'created_at' => 'datetime',
     ];
+
+    // =============================================
+    // ADD THESE RELATIONSHIPS
+    // =============================================
+
+    public function teacher()
+    {
+        return $this->belongsTo(Teacher::class, 'teacher_id', 'teacherID');
+    }
+
+    public function student()
+    {
+        return $this->belongsTo(Student::class, 'student_id', 'studentID');
+    }
 }

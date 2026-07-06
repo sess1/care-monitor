@@ -14,6 +14,7 @@ class Report extends Model
     protected $fillable = [
         'studentID',
         'generatedBy',
+        'approvedBy',
         'startDate',
         'endDate',
         'generatedDate',
@@ -22,13 +23,37 @@ class Report extends Model
         'pdfFile',
     ];
 
+    protected $casts = [
+        'startDate' => 'date',
+        'endDate' => 'date',
+        'generatedDate' => 'datetime',
+    ];
+
+    // =============================================
+    // ADD THESE RELATIONSHIPS
+    // =============================================
+
+    /**
+     * A report belongs to a student
+     */
     public function student()
     {
         return $this->belongsTo(Student::class, 'studentID', 'studentID');
     }
 
-    public function teacher()
+    /**
+     * A report belongs to a teacher (who generated it)
+     */
+    public function generator()
     {
         return $this->belongsTo(Teacher::class, 'generatedBy', 'teacherID');
+    }
+
+    /**
+     * A report belongs to a supervisor (who approved it)
+     */
+    public function approver()
+    {
+        return $this->belongsTo(Supervisor::class, 'approvedBy', 'supervisorID');
     }
 }

@@ -26,4 +26,16 @@ class Parents extends Model
     protected $hidden = [
         'password',
     ];
+
+    // =============================================
+    // ADD THIS RELATIONSHIP
+    // =============================================
+
+    /**
+     * A parent can have many children (students)
+     */
+    public function students()
+    {
+        return $this->hasMany(Student::class, 'parentID', 'parentID');
+    }
 }

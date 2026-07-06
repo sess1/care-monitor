@@ -26,4 +26,24 @@ class Supervisor extends Model
     protected $hidden = [
         'password',
     ];
+
+    // =============================================
+    // ADD THESE RELATIONSHIPS
+    // =============================================
+
+    /**
+     * A supervisor can approve many behaviour records
+     */
+    public function approvedBehaviourRecords()
+    {
+        return $this->hasMany(BehaviourRecord::class, 'approvedBy', 'supervisorID');
+    }
+
+    /**
+     * A supervisor can approve many reports
+     */
+    public function approvedReports()
+    {
+        return $this->hasMany(Report::class, 'approvedBy', 'supervisorID');
+    }
 }
