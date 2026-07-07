@@ -75,7 +75,7 @@
         <h2 class="text-center">Generate Behaviour Report</h2>
 
         <div class="info-banner">
-            cOnly APPROVED behaviour records are included in reports.
+            Only APPROVED behaviour records are included in reports.
         </div>
 
         <form id="reportForm">

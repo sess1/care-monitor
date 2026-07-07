@@ -8,6 +8,7 @@ use App\Models\Student;
 use App\Models\Report;
 use App\Models\Notification;
 use App\Models\Parents;
+use App\Models\Teacher;
 use Illuminate\Http\Request;
 use Illuminate\Support\Facades\Session;
 use Illuminate\Support\Facades\Log;
@@ -90,10 +91,11 @@ class ReportController extends Controller
             $message = 'Behaviour report has been generated successfully.';
         }
 
-        $parent = Parents::where('parentID', $student->parentID)->first();
-        if ($parent) {
+        $teacher = Teacher::where('teacherID', $teacherID)->first();
+        
+        if ($teacher) {
             Notification::create([
-                'teacher_id' => $parent->parentID,
+                'teacher_id' => $teacher->teacherID, 
                 'student_id' => $request->studentID,
                 'student_name' => $student->name ?? 'Unknown',
                 'message' => $message,
@@ -106,6 +108,13 @@ class ReportController extends Controller
                 'is_read' => false,
                 'created_at' => now(),
             ]);
+        }
+
+        $parent = Parents::where('parentID', $student->parentID)->first();
+        if ($parent) {
+            // If you have a parent notification table or separate column
+            // For now, we'll skip notifying parent directly to avoid errors
+            // Or you can add a 'parent_id' column to notifications table
         }
 
         return response()->json([

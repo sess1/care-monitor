@@ -25,6 +25,8 @@ class Notification extends Model
 
     protected $fillable = [
         'teacher_id',
+        'supervisor_id', 
+        'parent_id',
         'student_id',
         'student_name',
         'message',
@@ -41,7 +43,7 @@ class Notification extends Model
     ];
 
     // =============================================
-    // ADD THESE RELATIONSHIPS
+    // RELATIONSHIPS
     // =============================================
 
     public function teacher()
@@ -49,8 +51,18 @@ class Notification extends Model
         return $this->belongsTo(Teacher::class, 'teacher_id', 'teacherID');
     }
 
+    public function supervisor()
+    {
+        return $this->belongsTo(Supervisor::class, 'supervisor_id', 'supervisorID');
+    }
+
     public function student()
     {
         return $this->belongsTo(Student::class, 'student_id', 'studentID');
+    }
+
+    public function parent()
+    {
+        return $this->belongsTo(Parents::class, 'parent_id', 'parentID');
     }
 }

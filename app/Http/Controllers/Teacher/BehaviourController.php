@@ -50,7 +50,8 @@ class BehaviourController extends Controller
         
         foreach ($supervisors as $supervisor) {
             Notification::create([
-                'teacher_id' => $supervisor->supervisorID,
+                'teacher_id' => null,  
+                'supervisor_id' => $supervisor->supervisorID, 
                 'student_id' => $request->studentID,
                 'student_name' => $student->name ?? $request->studentID,
                 'message' => 'New behaviour recorded - pending approval',
